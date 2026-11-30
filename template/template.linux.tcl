@@ -20,6 +20,7 @@ prepend-path CPATH [file join $prefix "include"]
 prepend-path LD_LIBRARY_PATH [file join $prefix "lib"]
 prepend-path LD_LIBRARY_PATH [file join $prefix "lib64"]
 prepend-path PYTHONPATH [file join $prefix "lib" "python${python_version}" "site-packages"]
+prepend-path PYTHONPATH [file join $prefix "lib64" "python${python_version}" "site-packages"]
 prepend-path CMAKE_PREFIX_PATH $prefix
 
 $MODULE_DEPENDS_ON
